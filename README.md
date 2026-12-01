@@ -1,65 +1,81 @@
- 👋 Hi, I'm Ziad El Yazidi
+<h1 align="center">Ziad EL YAZIDI</h1>
 
-🎓 Engineering Student in Computer Science & Management
-💡 Passionate about AI, Automation, and Microservices
+<p align="center">
+  <b>Élève-ingénieur d'État · Informatique & Gestion · EHEIM Oujda (diplôme 2027)</b><br/>
+  <i>State Engineering student · Computer Science & Management · graduating 2027</i>
+</p>
 
+<p align="center">
+  <a href="https://linkedin.com/in/ziadelyazidi"><img src="https://img.shields.io/badge/LinkedIn-ziadelyazidi-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ziadelyazidi4@gmail.com"><img src="https://img.shields.io/badge/Email-ziadelyazidi4%40gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Mobilité-Casablanca%20·%20Rabat%20·%20Tanger%20·%20Marrakech%20·%20Oujda-2E7D32" alt="Mobilité"/>
+</p>
 
- 🚀 About Me
+> 🎯 **Recherche un stage PFE de 6 mois à partir de février 2027**
+> *Looking for a 6-month end-of-studies internship (PFE) starting February 2027*
 
-Motivated and solution-oriented engineering student, I specialize in building intelligent systems using automation tools, APIs, and modern architectures.
-I enjoy designing scalable solutions that combine AI, real-time data processing, and business logic.
+---
 
+### 🧭 Deux profils, un ingénieur · Two tracks
 
- 🔥 Featured Projects
+| 💻 Full-Stack & Intelligence Artificielle | 📊 Data Analyst, BI & ERP |
+|---|---|
+| Applications web et mobiles en microservices (Spring Boot, ASP.NET Core, React, Angular, React Native), vision par ordinateur (YOLOv8, OpenCV) et intégration de LLM. | Modélisation et pilotage de la donnée : SQL Server, Power Query, Power BI / DAX, Power Platform, ERP Odoo et SAP S/4HANA, automatisation de processus. |
+| *Web & mobile microservices, computer vision and LLM integration.* | *Data modeling, BI dashboards, Power Platform, ERP and process automation.* |
 
- 🤖 AI Agent Workflow (n8n)
-  Automation workflow integrating APIs, conditional logic, Telegram alerts, and Google Sheets logging.
+---
 
- 📰 News Automation System (n8n)
-  Automated news monitoring using News API with real-time Telegram notifications.
+### 🚀 Projets phares · Featured projects
 
- 📊 Lead Management Automation (n8n)
-  Automated lead tracking system with alerts and data logging.
+| Projet | En bref | Stack |
+|---|---|---|
+| 📊 **[OptiFlow 360](https://github.com/Ziadelyazidi07/OptiFlow-360-PowerPlatform-BI)** | Tour de contrôle Spend & Operations d'un groupe industriel multi-sites : ETL Bronze/Silver/Gold, 117 mesures DAX, RLS, simulation What-If, boucle d'action Power Apps → Power Automate. | SQL Server · Power Query (M) · Power BI · Power Apps · Power Automate · Python |
+| 🛡️ **[StaySafe](https://github.com/Ziadelyazidi07/StaySafe)** | Plateforme SaaS de vidéosurveillance intelligente : détection d'incidents en temps réel (YOLOv8) et architecture microservices orientée événements. *PFA 4e année.* | Angular · ASP.NET Core · Spring Boot · Python · YOLOv8 · RabbitMQ · Docker |
+| 🧠 **[neuroCare](https://github.com/Ziadelyazidi07/NeuroCare1)** | Application mobile offline-first d'observance thérapeutique et de pré-dépistage pour seniors, en français et en arabe, rappels avec la voix d'un proche. 🏆 *Finaliste du Nexus HealthTech Hackathon.* | React Native (Expo) · TypeScript · Spring Boot · PostgreSQL · FastAPI · Docker |
+| 🤖 **PFE-AutoPilot** | Assistant IA de veille et de candidature : scoring d'offres par LLM, rédaction contrôlée par un garde-fou qualité, validation humaine via Telegram. *Dépôt privé, démonstration sur demande.* | Python · Gemini · Groq · Playwright · Telegram Bot API |
+| ⚙️ **[Automatisations n8n](https://github.com/Ziadelyazidi07?tab=repositories&q=n8n)** | Série de workflows métier : scoring de leads CRM, reporting marketing, traitement de commandes, alertes. | n8n · Webhooks · JavaScript · Google Sheets · Telegram |
 
+---
 
- 🛠️ Technical Skills
+### 💼 Expérience · Experience
 
-* Languages: Java, Python, PHP, JavaScript
-* Frameworks: Spring Boot, .NET, Angular
-* Automation: n8n, API Integration, Cron Jobs
-* AI & Vision: YOLOv8, TensorFlow, OpenCV
-* Databases: MySQL, PostgreSQL, SQL Server
-* Tools: Docker, Docker Compose, Power BI
-* Methodologies: OOP, MVC, SCRUM
+- **Stagiaire Développeur Full-Stack — Munisys**, Casablanca *(juil.–sept. 2026)*
+  Portail web décisionnel modulaire React & Spring Boot sur SQL Server : filtrage multicritère, vues analytiques publiques et privées, export Excel automatisé.
+- **Chef de projet mobile — TechByWe**, Casablanca *(avr.–juil. 2025)*
+  Pilotage du cycle complet, du cahier des charges à la mise en production : user stories, sprints Scrum, recette client.
+- **Stagiaire — Colaimo**, Oujda *(juil.–août 2023)*
+  Application web HTML / CSS / PHP.
 
+---
 
- 💼 Experience
+### 🛠️ Stack technique · Tech stack
 
-* Project Manager – Techbywe (2025–Present)
+| Domaine | Technologies |
+|---|---|
+| **Backend** | Java · Spring Boot · C# · ASP.NET Core · Python · FastAPI · PHP · REST · JWT · RabbitMQ |
+| **Frontend / Mobile** | TypeScript · React · Angular · React Native (Expo) · HTML / CSS / SCSS |
+| **Data / BI** | SQL Server · PostgreSQL · MySQL · Power BI (DAX, RLS) · Power Query (M) · Excel avancé · Python (pandas) |
+| **IA / Computer Vision** | YOLOv8 · OpenCV · TensorFlow · API LLM (Gemini, Groq) · prompt engineering |
+| **DevOps / ERP / Automatisation** | Docker · Docker Compose · Git / GitHub · Power Apps · Power Automate · n8n · Odoo · SAP S/4HANA |
+| **Méthodes** | Scrum · architecture microservices · architecture hexagonale · tests automatisés |
 
-  * Leading mobile project development
-  * Managing quality, timelines, and communication
+---
 
-* Intern – COLAIMO (2023)
+### 📜 Certifications
 
-  * Participated in business processes
-  * Strengthened professional and technical skills
+- Scrum Fundamentals Certified (**SFC™**) — SCRUMstudy
+- **PMI** — Agile Project Management · Generative AI Overview for Project Managers
+- **SAP S/4HANA**
+- **IBM** — AI-Enabled Applications
+- **Cisco Networking Academy**
 
+---
 
- 🌍 Languages
+### 🌍 Langues & engagement · Languages & leadership
 
-* Arabic: Native
-* French: Fluent
-* English: Intermediate
+- 🇲🇦 Arabe (langue maternelle) · 🇫🇷 Français (courant) · 🇬🇧 Anglais (intermédiaire)
+- Président du **Rotary Club Oujda** · Vice-président du **BDE de l'EHEIM**
 
+---
 
- 📫 Contact
-
-* 📧 Email: [ziadelyazidi4@gmail.com](mailto:ziadelyazidi4@gmail.com)
-* 💼 LinkedIn: Ziad EL YAZIDI
-* 💻 GitHub: https://github.com/Ziadelyazidi07
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><i>Disponible pour un entretien · Open to interviews — <a href="mailto:ziadelyazidi4@gmail.com">ziadelyazidi4@gmail.com</a></i></p>
