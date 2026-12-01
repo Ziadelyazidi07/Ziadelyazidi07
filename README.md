@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/ziadelyazidi"><img src="https://img.shields.io/badge/LinkedIn-ziadelyazidi-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.credly.com/users/ziad-el-yazidi"><img src="https://img.shields.io/badge/Credly-certifications%20v%C3%A9rifi%C3%A9es-FF6B00?logo=credly&logoColor=white" alt="Credly"/></a>
   <a href="mailto:ziadelyazidi4@gmail.com"><img src="https://img.shields.io/badge/Email-ziadelyazidi4%40gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Mobilité-Casablanca%20·%20Rabat%20·%20Tanger%20·%20Marrakech%20·%20Oujda-2E7D32" alt="Mobilité"/>
 </p>
@@ -31,7 +32,7 @@
 |---|---|---|
 | 📊 **[OptiFlow 360](https://github.com/Ziadelyazidi07/OptiFlow-360-PowerPlatform-BI)** | Tour de contrôle Spend & Operations d'un groupe industriel multi-sites : ETL Bronze/Silver/Gold, 117 mesures DAX, RLS, simulation What-If, boucle d'action Power Apps → Power Automate. | SQL Server · Power Query (M) · Power BI · Power Apps · Power Automate · Python |
 | 🛡️ **[StaySafe](https://github.com/Ziadelyazidi07/StaySafe)** | Plateforme SaaS de vidéosurveillance intelligente : détection d'incidents en temps réel (YOLOv8) et architecture microservices orientée événements. *PFA 4e année.* | Angular · ASP.NET Core · Spring Boot · Python · YOLOv8 · RabbitMQ · Docker |
-| 🧠 **[neuroCare](https://github.com/Ziadelyazidi07/NeuroCare1)** | Application mobile offline-first d'observance thérapeutique et de pré-dépistage pour seniors, en français et en arabe, rappels avec la voix d'un proche. 🏆 *Finaliste du Nexus HealthTech Hackathon.* | React Native (Expo) · TypeScript · Spring Boot · PostgreSQL · FastAPI · Docker |
+| 🧠 **[neuroCare](https://github.com/Ziadelyazidi07/neuroCare)** | Application mobile offline-first d'observance thérapeutique et de pré-dépistage pour seniors, en français et en arabe, rappels avec la voix d'un proche. 🏆 *Finaliste du Nexus HealthTech Hackathon.* | React Native (Expo) · TypeScript · Spring Boot · PostgreSQL · FastAPI · Docker |
 | 🤖 **PFE-AutoPilot** | Assistant IA de veille et de candidature : scoring d'offres par LLM, rédaction contrôlée par un garde-fou qualité, validation humaine via Telegram. *Dépôt privé, démonstration sur demande.* | Python · Gemini · Groq · Playwright · Telegram Bot API |
 | ⚙️ **[Automatisations n8n](https://github.com/Ziadelyazidi07?tab=repositories&q=n8n)** | Série de workflows métier : scoring de leads CRM, reporting marketing, traitement de commandes, alertes. | n8n · Webhooks · JavaScript · Google Sheets · Telegram |
 
@@ -62,6 +63,8 @@
 ---
 
 ### 📜 Certifications
+
+> 🔗 Badges vérifiables sur **[Credly](https://www.credly.com/users/ziad-el-yazidi)** · *Verified badges on Credly*
 
 - Scrum Fundamentals Certified (**SFC™**) — SCRUMstudy
 - **PMI** — Agile Project Management · Generative AI Overview for Project Managers
